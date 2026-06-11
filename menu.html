@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>メニュー・料金 | MAISON ROSE</title>
+    <meta name="description" content="MAISON ROSEのメニューと料金一覧。ヘア・ネイル・まつ毛エクステの詳細料金をご確認ください。">
+    <link rel="stylesheet" href="tokens.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={theme:{extend:{colors:{'ink':'#111318','soft':'#6B7280'},fontFamily:{sans:['"Noto Sans JP"','sans-serif'],latin:['"DM Sans"','sans-serif'],display:['"Cormorant Garamond"','serif']}}}}</script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full z-50" style="background:rgba(255,255,255,0.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--color-rule);">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="nav-wordmark">MAISON ROSE<span class="accent-dot">.</span></a>
+        <ul class="hidden md:flex items-center gap-9">
+            <li><a href="menu.html" class="nav-link">メニュー・料金</a></li>
+            <li><a href="about.html" class="nav-link">サロンについて</a></li>
+            <li><a href="contact.html" class="btn-primary" style="padding:10px 22px;font-size:0.78rem;">ご予約・お問い合わせ</a></li>
+        </ul>
+        <button class="md:hidden hamburger-btn" onclick="toggleMobileNav()" aria-label="メニュー">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+    </nav>
+    <div id="mobile-nav" class="mobile-nav-drawer">
+        <ul class="px-6 py-5 flex flex-col gap-5">
+            <li><a href="menu.html" class="nav-link" onclick="closeMobileNav()">メニュー・料金</a></li>
+            <li><a href="about.html" class="nav-link" onclick="closeMobileNav()">サロンについて</a></li>
+            <li><a href="contact.html" class="nav-link" onclick="closeMobileNav()">ご予約・お問い合わせ</a></li>
+        </ul>
+    </div>
+</header>
+
+
+<!-- PAGE TITLE -->
+<section style="background:var(--color-paper-2);padding:7rem 1.5rem 3.5rem;">
+    <div class="max-w-6xl mx-auto fade-in">
+        <p class="eyebrow mb-4">Menu & Price</p>
+        <h1 class="headline" style="font-size:clamp(1.9rem,3.8vw,2.8rem);">メニュー・料金</h1>
+        <div style="height:1px;width:36px;background:var(--color-accent);margin-top:1.5rem;"></div>
+    </div>
+</section>
+
+
+<!-- HAIR -->
+<section class="py-20 px-6" style="background:var(--color-paper);">
+    <div class="max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+            <div class="fade-in">
+                <div style="overflow:hidden;aspect-ratio:4/3;">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="ヘアメニュー" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+            </div>
+            <div class="fade-in d1">
+                <p class="eyebrow mb-4">Hair</p>
+                <h2 class="headline mb-6" style="font-size:clamp(1.6rem,3vw,2.2rem);">ヘアスタイリング</h2>
+                <p style="font-size:0.84rem;color:var(--color-muted);line-height:2.4;margin-bottom:2rem;">骨格・髪質に合わせたスタイルをご提案します。カラーはダメージを最小限に抑える薬剤を使用し、艶のある仕上がりを目指します。</p>
+                <table style="width:100%;border-collapse:collapse;">
+                    <tbody>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">カット</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥5,500〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">カラー（リタッチ）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥7,700〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">カラー（全体）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥11,000〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">パーマ</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥13,200〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">縮毛矯正</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥22,000〜</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">カット＋カラー（セット）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥16,500〜</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div style="height:1px;background:var(--color-rule);margin-bottom:4rem;"></div>
+
+        <!-- NAIL -->
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+            <div class="fade-in md:order-2">
+                <div style="overflow:hidden;aspect-ratio:4/3;">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="ネイルメニュー" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+            </div>
+            <div class="fade-in d1 md:order-1">
+                <p class="eyebrow mb-4">Nail</p>
+                <h2 class="headline mb-6" style="font-size:clamp(1.6rem,3vw,2.2rem);">ネイルケア</h2>
+                <p style="font-size:0.84rem;color:var(--color-muted);line-height:2.4;margin-bottom:2rem;">季節やシーンに合わせたデザインを豊富にご用意。爪の健康を第一に考えた施術を心がけています。</p>
+                <table style="width:100%;border-collapse:collapse;">
+                    <tbody>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">ジェルネイル（手・単色）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥8,800〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">ジェルネイル（手・アート）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥11,000〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">ジェルネイル（足）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥7,700〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">オフのみ</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥2,200〜</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">ネイルケア（手荒れ・ケア）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥4,400〜</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div style="height:1px;background:var(--color-rule);margin-bottom:4rem;"></div>
+
+        <!-- EYELASH -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <div style="overflow:hidden;aspect-ratio:4/3;">
+                    <img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=800&q=80" alt="まつ毛メニュー" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+            </div>
+            <div class="fade-in d1">
+                <p class="eyebrow mb-4">Eyelash</p>
+                <h2 class="headline mb-6" style="font-size:clamp(1.6rem,3vw,2.2rem);">まつ毛エクステ</h2>
+                <p style="font-size:0.84rem;color:var(--color-muted);line-height:2.4;margin-bottom:2rem;">目元の印象を変えることで、毎朝のメイク時間を短縮できます。自まつ毛を大切にした施術です。</p>
+                <table style="width:100%;border-collapse:collapse;">
+                    <tbody>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">まつ毛エクステ（80本）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥6,600〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">まつ毛エクステ（120本）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥8,800〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">まつ毛エクステ（160本）</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥11,000〜</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--color-rule);">
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">まつ毛パーマ</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥7,700〜</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:14px 0;font-size:0.85rem;color:#374151;">リフトアップ</td>
+                            <td style="padding:14px 0;font-size:0.85rem;text-align:right;" class="headline">¥8,800〜</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- NOTE -->
+<section class="py-10 px-6" style="background:var(--color-paper-2);">
+    <div class="max-w-6xl mx-auto fade-in">
+        <p style="font-size:0.78rem;color:var(--color-muted);line-height:2.4;">
+            ※ 料金はすべて税込みです。<br>
+            ※ 髪の長さ・状態・デザインの複雑さによって料金が変わる場合があります。詳しくはカウンセリング時にご確認ください。<br>
+            ※ セットメニューのご相談も承ります。お気軽にお問い合わせください。
+        </p>
+    </div>
+</section>
+
+
+<!-- CTA -->
+<section class="py-20 px-6 text-center" style="background:var(--color-paper);">
+    <div class="max-w-xl mx-auto fade-in">
+        <p class="eyebrow mb-5">Reservation</p>
+        <h2 class="headline mb-5" style="font-size:clamp(1.6rem,3vw,2.2rem);">ご予約・無料カウンセリング</h2>
+        <p style="font-size:0.88rem;color:var(--color-muted);line-height:2.2;margin-bottom:2rem;">初めての方も、まずはお気軽にご相談ください。</p>
+        <a href="contact.html" class="btn-primary" style="padding:14px 36px;">
+            ご予約はこちら
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer style="background:var(--color-dark);padding:2.5rem 1.5rem;">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        <a href="index.html" class="nav-wordmark" style="color:#fff;">MAISON ROSE<span class="accent-dot">.</span></a>
+        <nav class="hidden md:flex gap-8">
+            <a href="menu.html" class="footer-link">メニュー・料金</a>
+            <a href="about.html" class="footer-link">サロンについて</a>
+            <a href="contact.html" class="footer-link">ご予約</a>
+        </nav>
+        <p style="font-size:0.68rem;color:#374151;letter-spacing:0.08em;">© 2024 MAISON ROSE. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    const io = new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('.fade-in').forEach(el=>io.observe(el));
+    setTimeout(()=>document.querySelectorAll('section:first-of-type .fade-in').forEach(el=>el.classList.add('visible')),100);
+    function toggleMobileNav(){document.getElementById('mobile-nav').classList.toggle('open');}
+    function closeMobileNav(){document.getElementById('mobile-nav').classList.remove('open');}
+    const page=location.pathname.split('/').pop()||'index.html';
+    document.querySelectorAll('.nav-link[href]').forEach(a=>{if(a.getAttribute('href')===page)a.classList.add('active');});
+</script>
+</body>
+</html>

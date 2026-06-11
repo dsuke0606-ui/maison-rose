@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ご予約・お問い合わせ | MAISON ROSE</title>
+    <meta name="description" content="MAISON ROSEへのご予約・お問い合わせ。無料カウンセリングもお気軽にどうぞ。">
+    <link rel="stylesheet" href="tokens.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={theme:{extend:{colors:{'ink':'#111318','soft':'#6B7280'},fontFamily:{sans:['"Noto Sans JP"','sans-serif'],latin:['"DM Sans"','sans-serif'],display:['"Cormorant Garamond"','serif']}}}}</script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full z-50" style="background:rgba(255,255,255,0.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--color-rule);">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="nav-wordmark">MAISON ROSE<span class="accent-dot">.</span></a>
+        <ul class="hidden md:flex items-center gap-9">
+            <li><a href="menu.html" class="nav-link">メニュー・料金</a></li>
+            <li><a href="about.html" class="nav-link">サロンについて</a></li>
+            <li><a href="contact.html" class="btn-primary" style="padding:10px 22px;font-size:0.78rem;">ご予約・お問い合わせ</a></li>
+        </ul>
+        <button class="md:hidden hamburger-btn" onclick="toggleMobileNav()" aria-label="メニュー">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+    </nav>
+    <div id="mobile-nav" class="mobile-nav-drawer">
+        <ul class="px-6 py-5 flex flex-col gap-5">
+            <li><a href="menu.html" class="nav-link" onclick="closeMobileNav()">メニュー・料金</a></li>
+            <li><a href="about.html" class="nav-link" onclick="closeMobileNav()">サロンについて</a></li>
+            <li><a href="contact.html" class="nav-link" onclick="closeMobileNav()">ご予約・お問い合わせ</a></li>
+        </ul>
+    </div>
+</header>
+
+
+<!-- PAGE TITLE -->
+<section style="background:var(--color-dark);padding:7rem 1.5rem 4rem;">
+    <div class="max-w-6xl mx-auto fade-in">
+        <p class="eyebrow mb-4" style="color:oklch(65% 0.09 10);">Reservation & Contact</p>
+        <h1 class="headline" style="font-size:clamp(1.9rem,3.8vw,2.8rem);color:#fff;">ご予約・お問い合わせ</h1>
+        <div style="height:1px;width:36px;background:var(--color-accent);margin-top:1.5rem;"></div>
+    </div>
+</section>
+
+
+<!-- INFO STRIP -->
+<section style="background:var(--color-accent);">
+    <div class="max-w-6xl mx-auto px-6 py-5 grid md:grid-cols-3 gap-0">
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 0;border-right:1px solid rgba(255,255,255,0.2);" class="fade-in">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            <div>
+                <p style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.65);">返信目安</p>
+                <p style="font-family:var(--font-body);font-size:0.82rem;color:#fff;">当日〜翌営業日</p>
+            </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 24px;border-right:1px solid rgba(255,255,255,0.2);" class="fade-in d1">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.17-.88a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+                <p style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.65);">電話受付</p>
+                <p style="font-family:var(--font-body);font-size:0.82rem;color:#fff;">10:00〜19:00（火曜定休）</p>
+            </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 24px;" class="fade-in d2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <div>
+                <p style="font-family:var(--font-ui);font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.65);">無料相談</p>
+                <p style="font-family:var(--font-body);font-size:0.82rem;color:#fff;">カウンセリング無料</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- 2つの予約方法 -->
+<section class="py-16 px-6" style="background:var(--color-paper-2);">
+    <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10 fade-in">
+            <p class="eyebrow mb-3">How to Reserve</p>
+            <h2 class="headline" style="font-size:clamp(1.4rem,2.5vw,1.9rem);">2つの方法でご予約できます</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-5 fade-in">
+
+            <!-- LINE -->
+            <div style="border:2px solid #06C755;background:var(--color-paper);padding:32px 28px;display:flex;flex-direction:column;gap:16px;">
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div style="width:36px;height:36px;background:#06C755;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.814 4.269 8.846 10.036 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975 1.742-1.907 2.547-3.842 2.547-5.968z"/></svg>
+                    </div>
+                    <div>
+                        <p style="font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;font-family:var(--font-ui);color:#06C755;margin-bottom:2px;">LINE</p>
+                        <h3 class="headline" style="font-size:1rem;">LINEで気軽に予約</h3>
+                    </div>
+                </div>
+                <p style="font-size:0.82rem;color:#6B7280;line-height:2.0;">希望日時・メニューをLINEでお送りください。写真を使ったイメージ共有もできます。</p>
+                <ul style="font-size:0.78rem;color:#374151;line-height:2.4;list-style:none;padding:0;">
+                    <li style="display:flex;gap:8px;"><span style="color:#06C755;">✓</span>当日返信（通常数時間以内）</li>
+                    <li style="display:flex;gap:8px;"><span style="color:#06C755;">✓</span>写真・画像の送受信OK</li>
+                    <li style="display:flex;gap:8px;"><span style="color:#06C755;">✓</span>気軽に相談できる</li>
+                </ul>
+                <a href="#" style="display:flex;align-items:center;justify-content:center;gap:8px;background:#06C755;color:#fff;padding:14px;font-family:var(--font-body);font-size:0.82rem;letter-spacing:0.06em;text-decoration:none;transition:background var(--dur-short);" onmouseover="this.style.background='#05AD4A'" onmouseout="this.style.background='#06C755'">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.814 4.269 8.846 10.036 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975 1.742-1.907 2.547-3.842 2.547-5.968z"/></svg>
+                    友だち追加して予約する
+                </a>
+            </div>
+
+            <!-- フォーム -->
+            <div style="border:1px solid var(--color-rule);background:var(--color-paper);padding:32px 28px;display:flex;flex-direction:column;gap:16px;">
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div style="width:36px;height:36px;background:var(--color-accent-bg);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <div>
+                        <p style="font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;font-family:var(--font-ui);color:var(--color-accent);margin-bottom:2px;">Form</p>
+                        <h3 class="headline" style="font-size:1rem;">フォームで予約</h3>
+                    </div>
+                </div>
+                <p style="font-size:0.82rem;color:#6B7280;line-height:2.0;">希望日時・メニュー・ご要望をまとめて送れます。</p>
+                <ul style="font-size:0.78rem;color:#374151;line-height:2.4;list-style:none;padding:0;">
+                    <li style="display:flex;gap:8px;"><span style="color:var(--color-accent);">✓</span>翌営業日以内に返信</li>
+                    <li style="display:flex;gap:8px;"><span style="color:var(--color-accent);">✓</span>要望を詳しく伝えられる</li>
+                    <li style="display:flex;gap:8px;"><span style="color:var(--color-accent);">✓</span>記録として残る</li>
+                </ul>
+                <a href="#form" style="display:flex;align-items:center;justify-content:center;gap:8px;background:var(--color-accent);color:#fff;padding:14px;font-family:var(--font-body);font-size:0.82rem;letter-spacing:0.06em;text-decoration:none;transition:background var(--dur-short);" onmouseover="this.style.background='var(--color-focus)'" onmouseout="this.style.background='var(--color-accent)'">
+                    フォームに進む →
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- FORM -->
+<section id="form" class="py-20 px-6" style="background:var(--color-paper);">
+    <div class="max-w-2xl mx-auto">
+        <div class="text-center mb-12 fade-in">
+            <p class="eyebrow mb-3">Reservation Form</p>
+            <h2 class="headline" style="font-size:clamp(1.5rem,2.5vw,2rem);">予約フォーム</h2>
+        </div>
+        <form class="fade-in d1" style="display:flex;flex-direction:column;gap:20px;">
+            <div>
+                <label class="form-label">お名前 <span style="color:var(--color-accent);">*</span></label>
+                <input type="text" class="form-input" placeholder="山田 花子" required>
+            </div>
+            <div>
+                <label class="form-label">電話番号 <span style="color:var(--color-accent);">*</span></label>
+                <input type="tel" class="form-input" placeholder="090-0000-0000" required>
+            </div>
+            <div>
+                <label class="form-label">メールアドレス</label>
+                <input type="email" class="form-input" placeholder="example@email.com">
+            </div>
+            <div>
+                <label class="form-label">ご希望のメニュー <span style="color:var(--color-accent);">*</span></label>
+                <select class="form-input" required style="cursor:pointer;">
+                    <option value="" disabled selected>選択してください</option>
+                    <option>ヘア（カット）</option>
+                    <option>ヘア（カット＋カラー）</option>
+                    <option>ヘア（パーマ）</option>
+                    <option>ネイル（手）</option>
+                    <option>ネイル（足）</option>
+                    <option>まつ毛エクステ</option>
+                    <option>まつ毛パーマ</option>
+                    <option>複数メニュー（詳細は備考に）</option>
+                </select>
+            </div>
+            <div>
+                <label class="form-label">ご希望の日時（第1〜第3希望） <span style="color:var(--color-accent);">*</span></label>
+                <input type="text" class="form-input" placeholder="例：7/10（水）14:00〜、7/12（金）午前中など" required>
+            </div>
+            <div>
+                <label class="form-label">備考・ご要望</label>
+                <textarea class="form-input" rows="4" placeholder="初めての来店・アレルギーの有無・イメージなどをご記入ください" style="resize:vertical;"></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:16px;">
+                予約内容を送信する
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p style="font-size:0.75rem;color:var(--color-muted);text-align:center;line-height:2;">送信後、翌営業日以内にご連絡いたします。<br>急ぎの場合はLINEまたはお電話をご利用ください。</p>
+        </form>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer style="background:var(--color-dark);padding:2.5rem 1.5rem;">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        <a href="index.html" class="nav-wordmark" style="color:#fff;">MAISON ROSE<span class="accent-dot">.</span></a>
+        <nav class="hidden md:flex gap-8">
+            <a href="menu.html" class="footer-link">メニュー・料金</a>
+            <a href="about.html" class="footer-link">サロンについて</a>
+            <a href="contact.html" class="footer-link">ご予約</a>
+        </nav>
+        <p style="font-size:0.68rem;color:#374151;letter-spacing:0.08em;">© 2024 MAISON ROSE. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    const io = new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('.fade-in').forEach(el=>io.observe(el));
+    setTimeout(()=>document.querySelectorAll('section:first-of-type .fade-in').forEach(el=>el.classList.add('visible')),100);
+    function toggleMobileNav(){document.getElementById('mobile-nav').classList.toggle('open');}
+    function closeMobileNav(){document.getElementById('mobile-nav').classList.remove('open');}
+    const page=location.pathname.split('/').pop()||'index.html';
+    document.querySelectorAll('.nav-link[href]').forEach(a=>{if(a.getAttribute('href')===page)a.classList.add('active');});
+</script>
+</body>
+</html>

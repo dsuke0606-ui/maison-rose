@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サロンについて | MAISON ROSE</title>
+    <meta name="description" content="MAISON ROSEについて。心斎橋の完全個室トータルビューティーサロン。コンセプト・スタッフ紹介・こだわりをご紹介します。">
+    <link rel="stylesheet" href="tokens.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={theme:{extend:{colors:{'ink':'#111318','soft':'#6B7280'},fontFamily:{sans:['"Noto Sans JP"','sans-serif'],latin:['"DM Sans"','sans-serif'],display:['"Cormorant Garamond"','serif']}}}}</script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full z-50" style="background:rgba(255,255,255,0.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--color-rule);">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="nav-wordmark">MAISON ROSE<span class="accent-dot">.</span></a>
+        <ul class="hidden md:flex items-center gap-9">
+            <li><a href="menu.html" class="nav-link">メニュー・料金</a></li>
+            <li><a href="about.html" class="nav-link">サロンについて</a></li>
+            <li><a href="contact.html" class="btn-primary" style="padding:10px 22px;font-size:0.78rem;">ご予約・お問い合わせ</a></li>
+        </ul>
+        <button class="md:hidden hamburger-btn" onclick="toggleMobileNav()" aria-label="メニュー">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+    </nav>
+    <div id="mobile-nav" class="mobile-nav-drawer">
+        <ul class="px-6 py-5 flex flex-col gap-5">
+            <li><a href="menu.html" class="nav-link" onclick="closeMobileNav()">メニュー・料金</a></li>
+            <li><a href="about.html" class="nav-link" onclick="closeMobileNav()">サロンについて</a></li>
+            <li><a href="contact.html" class="nav-link" onclick="closeMobileNav()">ご予約・お問い合わせ</a></li>
+        </ul>
+    </div>
+</header>
+
+
+<!-- INTRO (ダーク) -->
+<section style="background:var(--color-dark);padding:9rem 1.5rem 5rem;">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+        <div class="fade-in">
+            <p class="eyebrow mb-5" style="color:oklch(65% 0.09 10);">About</p>
+            <h1 class="headline mb-6" style="font-size:clamp(2rem,4vw,3.2rem);color:#fff;line-height:1.15;">
+                忙しい毎日の中で、<br>自分を大切にする時間を。
+            </h1>
+            <div style="height:1px;width:36px;background:var(--color-accent);margin-bottom:1.8rem;"></div>
+            <p style="font-size:0.88rem;color:rgba(255,255,255,0.65);line-height:2.6;">
+                MAISON ROSE は、「忙しい女性が少ない時間で最大限きれいになれる場所」をコンセプトに生まれたトータルビューティーサロンです。
+            </p>
+        </div>
+        <div class="fade-in d1">
+            <div style="overflow:hidden;aspect-ratio:3/4;max-width:400px;margin-left:auto;">
+                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&q=80" alt="サロン内装" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- CONCEPT -->
+<section class="py-24 px-6" style="background:var(--color-paper);">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+        <div class="fade-in">
+            <div style="overflow:hidden;aspect-ratio:4/3;">
+                <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=800&q=80" alt="サロンコンセプト" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+        </div>
+        <div class="fade-in d1">
+            <p class="eyebrow mb-5">Concept</p>
+            <h2 class="headline mb-6" style="font-size:clamp(1.6rem,3vw,2.2rem);">一度の来店で、<br>全部叶える。</h2>
+            <div style="height:1px;width:36px;background:var(--color-accent);margin-bottom:1.8rem;"></div>
+            <p style="font-size:0.88rem;color:var(--color-muted);line-height:2.6;margin-bottom:1.2rem;">ヘアサロン・ネイルサロン・まつ毛サロンをそれぞれ予約し、3か所をハシゴする——そんな手間を省きたいという想いから、MAISON ROSE はスタートしました。</p>
+            <p style="font-size:0.88rem;color:var(--color-muted);line-height:2.6;">完全個室のプライベート空間で、お一人おひとりに集中した施術をご提供します。</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- こだわり3点 -->
+<section class="py-24 px-6" style="background:var(--color-paper-2);">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+            <p class="eyebrow mb-4">Our Values</p>
+            <h2 class="headline" style="font-size:clamp(1.7rem,3vw,2.4rem);">私たちのこだわり</h2>
+            <div style="height:1px;width:36px;background:var(--color-accent);margin:1.5rem auto 0;"></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="fade-in" style="background:var(--color-paper);padding:40px 32px;border-top:2px solid var(--color-accent);">
+                <p style="font-family:var(--font-display);font-size:2.5rem;color:var(--color-accent);margin-bottom:20px;line-height:1;">01</p>
+                <h3 class="headline mb-4" style="font-size:1.2rem;">お客様の時間を大切に</h3>
+                <p style="font-size:0.82rem;color:var(--color-muted);line-height:2.3;">予約時間に遅れない、施術時間を守る。当たり前のことを徹底します。待ち時間ゼロを目指した完全予約制です。</p>
+            </div>
+            <div class="fade-in d1" style="background:var(--color-paper);padding:40px 32px;border-top:2px solid var(--color-accent);">
+                <p style="font-family:var(--font-display);font-size:2.5rem;color:var(--color-accent);margin-bottom:20px;line-height:1;">02</p>
+                <h3 class="headline mb-4" style="font-size:1.2rem;">髪・爪・肌を傷めない施術</h3>
+                <p style="font-size:0.82rem;color:var(--color-muted);line-height:2.3;">綺麗にすることと、健康を守ることは両立できます。厳選した薬剤・グルーを使用し、ダメージを最小限に抑えます。</p>
+            </div>
+            <div class="fade-in d2" style="background:var(--color-paper);padding:40px 32px;border-top:2px solid var(--color-accent);">
+                <p style="font-family:var(--font-display);font-size:2.5rem;color:var(--color-accent);margin-bottom:20px;line-height:1;">03</p>
+                <h3 class="headline mb-4" style="font-size:1.2rem;">仕上がりの再現性</h3>
+                <p style="font-size:0.82rem;color:var(--color-muted);line-height:2.3;">「家でも同じようにできる」スタイルを提案します。毎朝のセットが楽になるよう、ヘアケアのアドバイスも行います。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- STAFF -->
+<section class="py-24 px-6" style="background:var(--color-paper);">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+            <p class="eyebrow mb-4">Staff</p>
+            <h2 class="headline" style="font-size:clamp(1.7rem,3vw,2.4rem);">スタッフ紹介</h2>
+            <div style="height:1px;width:36px;background:var(--color-accent);margin:1.5rem auto 0;"></div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-10 max-w-3xl mx-auto">
+
+            <div class="fade-in" style="text-align:center;">
+                <div style="overflow:hidden;width:160px;height:160px;border-radius:50%;margin:0 auto 1.5rem;border:2px solid var(--color-rule);">
+                    <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=400&q=80" alt="スタイリスト" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+                <p class="eyebrow mb-2">Hair Stylist</p>
+                <h3 class="headline mb-3" style="font-size:1.3rem;">山田 美咲</h3>
+                <p style="font-size:0.78rem;color:var(--color-muted);line-height:2.3;">美容師歴12年。カラーとカットを得意とする。「お客様の日常が少し楽になるスタイルを」をモットーに施術しています。</p>
+            </div>
+
+            <div class="fade-in d1" style="text-align:center;">
+                <div style="overflow:hidden;width:160px;height:160px;border-radius:50%;margin:0 auto 1.5rem;border:2px solid var(--color-rule);">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="ネイリスト" style="width:100%;height:100%;object-fit:cover;">
+                </div>
+                <p class="eyebrow mb-2">Nail & Eyelash</p>
+                <h3 class="headline mb-3" style="font-size:1.3rem;">田中 花</h3>
+                <p style="font-size:0.78rem;color:var(--color-muted);line-height:2.3;">ネイル歴8年・まつ毛歴6年。繊細なアートと、自まつ毛を守るやさしい施術が得意です。</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ACCESS -->
+<section class="py-24 px-6" style="background:var(--color-paper-2);">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+        <div class="fade-in">
+            <p class="eyebrow mb-5">Access</p>
+            <h2 class="headline mb-8" style="font-size:clamp(1.6rem,3vw,2.2rem);">アクセス</h2>
+            <dl style="display:flex;flex-direction:column;gap:20px;">
+                <div style="display:flex;gap:20px;align-items:baseline;border-bottom:1px solid var(--color-rule);padding-bottom:16px;">
+                    <dt style="font-size:0.7rem;font-family:var(--font-ui);letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent);min-width:60px;">住所</dt>
+                    <dd style="font-size:0.88rem;color:#374151;line-height:1.8;">大阪府大阪市中央区心斎橋筋 1-○-○<br>○○ビル 3F</dd>
+                </div>
+                <div style="display:flex;gap:20px;align-items:baseline;border-bottom:1px solid var(--color-rule);padding-bottom:16px;">
+                    <dt style="font-size:0.7rem;font-family:var(--font-ui);letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent);min-width:60px;">最寄駅</dt>
+                    <dd style="font-size:0.88rem;color:#374151;line-height:1.8;">地下鉄御堂筋線「心斎橋駅」7番出口より徒歩3分</dd>
+                </div>
+                <div style="display:flex;gap:20px;align-items:baseline;border-bottom:1px solid var(--color-rule);padding-bottom:16px;">
+                    <dt style="font-size:0.7rem;font-family:var(--font-ui);letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent);min-width:60px;">営業時間</dt>
+                    <dd style="font-size:0.88rem;color:#374151;line-height:1.8;">10:00〜20:00（最終受付 19:00）</dd>
+                </div>
+                <div style="display:flex;gap:20px;align-items:baseline;">
+                    <dt style="font-size:0.7rem;font-family:var(--font-ui);letter-spacing:0.12em;text-transform:uppercase;color:var(--color-accent);min-width:60px;">定休日</dt>
+                    <dd style="font-size:0.88rem;color:#374151;line-height:1.8;">火曜日・第3水曜日</dd>
+                </div>
+            </dl>
+        </div>
+        <div class="fade-in d1" style="aspect-ratio:4/3;background:oklch(93% 0.005 0);display:flex;align-items:center;justify-content:center;border:1px solid var(--color-rule);">
+            <p style="font-size:0.78rem;color:var(--color-muted);text-align:center;line-height:2;">Google マップを<br>ここに埋め込みます</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- CTA -->
+<section class="py-20 px-6 text-center" style="background:var(--color-accent);">
+    <div class="max-w-xl mx-auto fade-in">
+        <p class="eyebrow mb-5" style="color:rgba(255,255,255,0.65);">Reservation</p>
+        <h2 class="headline mb-5" style="font-size:clamp(1.8rem,3.5vw,2.4rem);color:#fff;">ご予約・無料カウンセリング</h2>
+        <p style="font-size:0.88rem;color:rgba(255,255,255,0.75);line-height:2.2;margin-bottom:2.5rem;">初めてのご来店も、まずはお気軽にどうぞ。</p>
+        <a href="contact.html" style="display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,0.65);color:#fff;padding:13px 36px;font-family:var(--font-body);font-size:0.82rem;letter-spacing:0.06em;text-decoration:none;transition:background var(--dur-short);" onmouseover="this.style.background='rgba(255,255,255,0.15)'" onmouseout="this.style.background='transparent'">
+            ご予約はこちら
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer style="background:var(--color-dark);padding:2.5rem 1.5rem;">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        <a href="index.html" class="nav-wordmark" style="color:#fff;">MAISON ROSE<span class="accent-dot">.</span></a>
+        <nav class="hidden md:flex gap-8">
+            <a href="menu.html" class="footer-link">メニュー・料金</a>
+            <a href="about.html" class="footer-link">サロンについて</a>
+            <a href="contact.html" class="footer-link">ご予約</a>
+        </nav>
+        <p style="font-size:0.68rem;color:#374151;letter-spacing:0.08em;">© 2024 MAISON ROSE. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    const io = new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('.fade-in').forEach(el=>io.observe(el));
+    setTimeout(()=>document.querySelectorAll('section:first-of-type .fade-in').forEach(el=>el.classList.add('visible')),100);
+    function toggleMobileNav(){document.getElementById('mobile-nav').classList.toggle('open');}
+    function closeMobileNav(){document.getElementById('mobile-nav').classList.remove('open');}
+    const page=location.pathname.split('/').pop()||'index.html';
+    document.querySelectorAll('.nav-link[href]').forEach(a=>{if(a.getAttribute('href')===page)a.classList.add('active');});
+</script>
+</body>
+</html>
